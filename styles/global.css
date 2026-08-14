@@ -9,7 +9,7 @@
 
     --font-family: "Poppins", sans-serif;
     --text-lg: bold 32px/125% var(--font-family);
-    --text:  1px/1.5 var(--font-family);
+    --text:  16px/1.5 var(--font-family);
     --text-md: bold 14px/170% var(--font-family);
     --text-sm: bold 12px/170% var(--font-family);
 
@@ -22,6 +22,7 @@
 }
 
 body{
+    font: var(--text);
     color: var(--text-color-secondary);
     background-color: var(--background-color);
 }
